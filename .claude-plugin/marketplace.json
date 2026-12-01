@@ -1,0 +1,12 @@
+{
+  "name": "mi-marketplace",
+  "owner": {
+    "name": "Jose"
+  },
+  "plugins": [
+    {
+      "name": "mi-plugin",
+      "source": "./"
+    }
+  ]
+}
